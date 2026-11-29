@@ -15,12 +15,12 @@ const categories = ['All Projects', 'Data Analyst', 'Machine Learning', 'SQL'];
 const projects = [
     {
         id: 1,
-        title: 'Retail Sales Analytics & Forecasting (2020–2023) (kimia Farma)',
-        description: 'Processed 672K+ rows of sales data to build an interactive Looker Studio executive dashboard. Developed a time-series forecasting model using Python with a 5.22% error rate to guide strategic business planning.',
+        title: 'Retail Sales Analytics & Forecasting (2020–2023) – Kimia Farma x Rakamin Academy',
+        description: 'Project-based virtual internship case study. Processed 672K+ rows of simulated sales data to build an interactive Looker Studio executive dashboard. Developed a time-series forecasting model using Python with a 5.22% MAPE to simulate strategic business planning.',
         image: projek1,
         tags: ['SQL', 'Python', 'Looker Studio', 'Forecasting'],
         category: 'Data Analyst',
-        link: 'https://drive.google.com/file/d/1DrtQOr-ODRPldd1EjjdnhNX2dpIcLLIt/view?usp=sharing'
+        link: 'https://drive.google.com/file/d/1wbgefp-XkUi298DxXva4VuNPMvo2klOd/view?usp=sharing'
     },
     {
         id: 2,
